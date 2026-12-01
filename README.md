@@ -41,6 +41,15 @@ relaciona os três critérios de avaliação aos planos, arquivos de implementa�
 resultados e indicadores. O [índice de evidências](assets/testes-carga/README.md)
 identifica cada ambiente, período e limitação, preservando os resultados históricos.
 
+## Demonstração do frontend
+
+<div align="center">
+  <a href="https://youtu.be/Gur7yoTiQI0" target="_blank">
+    <img src="https://img.youtube.com/vi/Gur7yoTiQI0/hqdefault.jpg" alt="Demonstração em vídeo do frontend do View Show" width="720px">
+  </a>
+  <p><em>Clique na imagem para assistir à demonstração das telas do painel no YouTube.</em></p>
+</div>
+
 ## Descrição do projeto
 
 As plataformas de monitoração de mercado pressupõem protocolos modernos e um parque
